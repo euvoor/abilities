@@ -36,6 +36,8 @@ the initial snapshot of the prototype.
 
 ### Added
 
+- Add the read-only `core-experimental/plugins-query` and `core-experimental/themes-query` abilities for the current site.
+
 - Repository scaffold and tooling: Composer contract for `wordpress/abilities`
   (type `library`, zero runtime dependencies, PSR-4 `WordPress\Abilities\` →
   `src/`), WPCS and PHPStan lint configs (`composer run lint:phpcs`,
